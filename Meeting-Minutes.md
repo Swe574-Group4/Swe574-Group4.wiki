@@ -27,4 +27,4 @@
 - Decided issue templates (requirement and bugs)
 - Formed initial issue tags
 - Set up wiki pages (home, task management, meeting minutes)
-- 
+- Set up stand-up meeting schedule
