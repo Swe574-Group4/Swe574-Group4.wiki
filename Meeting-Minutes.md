@@ -12,6 +12,7 @@ Decisions/Actions
 - General knowledge shared regarding projects
 
 **MoM (12.10.2021)**
+<br>
 Attendees
 - Alper Pazarlıoğlu
 - Ramazan Kilimci
