@@ -1,27 +1,27 @@
-**MoM (11.10.2021)**
+## **MoM (11.10.2021)**
 
-Attendees
+### Attendees
 - Alper Pazarlıoğlu
 - Ramazan Kilimci
 - Selin Kocakuşak
-Agenda
+### Agenda
 - Electing a communicator
 - Knowledge sharing on the last semester projects
-Decisions/Actions
+### Decisions/Actions
 - Selin Kocakuşak selected as communicator.
 - General knowledge shared regarding projects
 
-**MoM (12.10.2021)**
-<br>
-Attendees
+## **MoM (12.10.2021)**
+
+### Attendees
 - Alper Pazarlıoğlu
 - Ramazan Kilimci
 - Selin Kocakuşak
 - Ahmet Tufan Helvacı
-Agenda
+### Agenda
 - Repository
 - Issue systematic
-Decisions/Actions
+### Decisions/Actions
 - Created repository
 - Decided issue templates (requirement and bugs)
 - Formed initial issue tags
