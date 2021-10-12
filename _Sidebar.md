@@ -1,2 +1,2 @@
- * [Home](https://github.com/selinkocakusak/swe573/wiki)
- * [Time Tracking](https://github.com/selinkocakusak/swe573/wiki/Time-Tracking)
+ * [Home](https://github.com/Swe574-Group4/Swe574-Group4/wiki)
+ * [Task Management](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Task-Management)
