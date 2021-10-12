@@ -21,6 +21,7 @@
 ### Agenda
 - Repository
 - Issue systematic
+- Framework
 ### Decisions/Actions
 - Created repository
 - Decided issue templates (requirement and bugs)
