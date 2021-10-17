@@ -43,4 +43,4 @@
 ### Decisions/Actions
 - Decided on Django framework
 - Stand-up meeting dates initially decided as Thursday and Sunday of each week
-- 
+- Overview of dev-ops strategies
