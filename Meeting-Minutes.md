@@ -28,3 +28,19 @@
 - Formed initial issue tags
 - Set up wiki pages (home, task management, meeting minutes)
 - Set up stand-up meeting schedule
+
+## **MoM (17.10.2021)**
+
+### Attendees
+- Alper Pazarlıoğlu
+- Ramazan Kilimci
+- Selin Kocakuşak
+- Umut Yılmaz
+### Agenda
+- Overview of project
+- Framework Decision
+- Stand-up meetings
+### Decisions/Actions
+- Decided on Django framework
+- Stand-up meeting dates initially decided as Thursday and Sunday of each week
+- 
