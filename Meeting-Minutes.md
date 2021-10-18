@@ -44,3 +44,20 @@
 - Decided on Django framework
 - Stand-up meeting dates initially decided as Thursday and Sunday of each week
 - Overview of dev-ops strategies
+
+## **MoM (18.10.2021)**
+### Attendees
+- Alper Pazarlıoğlu
+- Ramazan Kilimci
+- Selin Kocakuşak
+- Umut Yılmaz
+
+### Agenda
+- Select repository to continue with
+- Create a template for Wiki home page
+- Git procedure
+- Compile elicitation notes
+
+### Decisions/Actions
+- Decide on scenarios
+- Research activity stream
