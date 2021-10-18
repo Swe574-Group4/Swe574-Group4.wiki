@@ -47,6 +47,7 @@
 
 ## **MoM (18.10.2021)**
 ### Attendees
+- Ahmet Tufan Helvacı
 - Alper Pazarlıoğlu
 - Ramazan Kilimci
 - Selin Kocakuşak
