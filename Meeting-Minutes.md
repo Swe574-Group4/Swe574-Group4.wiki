@@ -62,3 +62,20 @@
 ### Decisions/Actions
 - Decide on scenarios
 - Research activity stream
+
+
+## **MoM (21.10.2021)**
+### Attendees
+- Ahmet Tufan Helvacı
+- Alper Pazarlıoğlu
+- Ramazan Kilimci
+- Selin Kocakuşak
+- Umut Yılmaz
+
+### Agenda
+- Git Merge and Pull request creation workshop
+- Overview of requirements gathered from elicitation
+- User scenarios 
+
+### Decisions/Actions
+- Allocation of scenarios
