@@ -10,6 +10,7 @@
 | `6` |User shall be able to create semantic tags if the login is successful.|Tagging|
 | `7` |User shall have a view panel for activities in accordance with preferences if the login is successful.|Activity|
 | `8` |User shall follow users if the user logged in. | Activity |
+| `9` |User shall unfollow users if the user logged in. | Activity |
 
 | No | <div align="left" > System Requirements |  |
 | --- | --- |--- |
