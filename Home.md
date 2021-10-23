@@ -20,3 +20,7 @@
 ***
 #### Please find [requirements](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Software-Requirements) of the project. ✔
 
+### Requirements Validation:
+***
+#### Please find [scenarios](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Software-Requirements) of the project. ✔
+
