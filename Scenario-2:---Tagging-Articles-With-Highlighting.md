@@ -9,11 +9,11 @@ Robert Michael Angelo is a researcher for Cancer Research Institute which is a U
 
 **Actions:**
 
-1. Leo adds lung cancer and smoking as a multi-word term to the search bar and hits the search button.
+1. Robert adds lung cancer and smoking as a multi-word term to the search bar and hits the search button.
 2. The search results are listed by the system.
-3. Leo uses date selector from the left menu in order to get the recent articles..
+3. Robert uses date selector from the left menu in order to get the recent articles.
 4. The system filters results according to added filter.
-5. He selects the articles he wants to tag to see the detail of it with abstract part.
+5. He selects the articles he wants to tag to see the detail of it with the Abstract part.
 6. He highlight the part he wants to include with tagging process.
 7. He searches the tag keywords  to be added from Wikidata API.
 
