@@ -26,4 +26,4 @@
 
 ### Deployment:
 ***
-#### Please find [local deployment](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Scenarios) of the project. ✔
+#### Please find [local deployment](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Deployment-Guide) of the project. ✔
