@@ -9,6 +9,7 @@
 | `5` |User shall be able to tag documents from [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) if the login is successful.|Tagging|
 | `6` |User shall be able to create semantic tags if the login is successful.|Tagging|
 | `7` |User shall have a view panel for activities in accordance with preferences if the login is successful.|Activity|
+| `8` |User shall follow users if the user logged in. | Activity |
 
 | No | <div align="left" > System Requirements |  |
 | --- | --- |--- |
@@ -29,6 +30,7 @@
 | `8` |System shall allow users to create semantic tags.|Tagging|
 | |  `8.1.` System shall allow semantic tags associated with the URL from [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page).|Tagging|
 | `9` |System shall allow tags only with the proof of concept such as title, and keywords retrieved from PubMed.|Tagging|
+| `10` | System shall update articles on a daily basis if there are new articles.|Searching|
 
 
 ### Non-functional Requirements
