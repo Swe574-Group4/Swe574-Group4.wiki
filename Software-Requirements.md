@@ -5,6 +5,8 @@
 | `1` |User shall be able to create an account by filling in username, email address, and password fields. |Login & Sign-up |
 | `2` |User shall be able to make an advanced search if the login is successful.| Searching|
 | `3` |User shall be able to search by filtering title, abstract, authors, and keywords if the login is successful.|Searching|
+| |  `3.1.` User shall be able to filter date with the beginning and the end date.|Searching|
+| |  `3.2.` User shall be able to view article results in a chronological order.|Searching|
 | `4` |User shall be able to search multi-word keywords without separating the keywords if the login is successful.| Searching|
 | `5` |User shall be able to tag documents from [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) if the login is successful.|Tagging|
 | `6` |User shall be able to create semantic tags if the login is successful.|Tagging|
