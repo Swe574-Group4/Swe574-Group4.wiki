@@ -6,3 +6,7 @@
 ### [Scenario 2: Tagging Articles With Highlighting](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Scenario-2:---Tagging-Articles-With-Highlighting)
 
 ### [Scenario 3: Searching Articles with Date Range](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Scenario-3:-Searching-Articles-with-Date-Range)
+
+### [Scenario 4: Improved Search Feature UX](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Scenario-4:-Improved-Search-Feature-UX)
+
+### [Scenario 5: User based recommendation suggestion feature](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Scenario-5:-User-based-recommendation-suggestion-feature)
