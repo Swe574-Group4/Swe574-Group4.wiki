@@ -29,3 +29,4 @@ Searching users using the tags they are created may not be effective. So we can 
 * Users can follow tags. So we can show the users who follow that tag.
 * If a user creates a tag, the system automatically makes the user follow that tag.
 * Another option is to follow articles. If one follows an article, the system can make the user follow all its related tags.
+* **We can skip all of them and can have user search field. If nothing specified, we can list all users. If specific user entered, we can list it or relevant ones. So this can be achieved with less complexity.**
