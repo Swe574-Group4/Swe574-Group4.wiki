@@ -10,7 +10,7 @@
 
 ### Project Scope:
 ***
- #### Project scope will be organized here. ✔
+ #### This Project mainly aims to extract scientific documents from Medical Domain and reach domain-specific concepts like anatomy, disease, and patients. It will also allow users to follow scientific topics and people, and tag Wikidata contents. ✔
 
 ### Setup and Research:
 ***
