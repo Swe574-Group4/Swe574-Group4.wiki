@@ -13,4 +13,5 @@ Welcome to the Swe574-Group4 wiki!
 | `3` | Local deployment troubleshoot with Ramazan | 110 min. | | Alper Pazarlıoğlu |
 | `3` | W3C Annotation Model research | 140 min. | Reading & writing blog post | Ramazan Kilimci |
 | `3` | GitHub Wiki update | 20 min. |  | Ramazan Kilimci |
-| Total|| 755 min. |
+| `3` | Mockup Template creation | 30 min. |  | Selin Kocakuşak|
+| Total|| 785 min. |
