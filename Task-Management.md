@@ -9,4 +9,8 @@ Welcome to the Swe574-Group4 wiki!
 | `2` | Requirements elicitation | 60 min. |  | Ramazan Kilimci |
 | `2` | Scenario preparation | 60 min. | Following User Scenario created | Ramazan Kilimci |
 | `2` | Local deployment guide preparation | 80 min. | | Ramazan Kilimci |
-| Total|| 375 min. |
+| `3` | Local deployment troubleshoot with Alper | 110 min. | | Ramazan Kilimci |
+| `3` | Local deployment troubleshoot with Ramazan | 110 min. | | Alper Pazarlıoğlu |
+| `3` | W3C Annotation Model research | 140 min. | Reading & writing blog post | Ramazan Kilimci |
+| `3` | GitHub Wiki update | 20 min. |  | Ramazan Kilimci |
+| Total|| 755 min. |
