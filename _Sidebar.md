@@ -8,6 +8,7 @@
      * [Software Requirements](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Software-Requirements)
  * Requirements Validation
      * [Scenarios](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Scenarios)
+     * [Mockups](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Mockups)
 * Deployment
     * [Local Deployment](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Deployment-Guide)
 
