@@ -14,7 +14,7 @@
 
 ### Setup and Research:
 ***
- #### All technology setup and researches will be followed here. [Research](https://github.com/selinkocakusak/swe573/wiki/Research). ✔
+ #### All technology setup and researches will be followed here. [Research](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Setup-and-Research). ✔
 
 ### Requirements Elicitation:
 ***
