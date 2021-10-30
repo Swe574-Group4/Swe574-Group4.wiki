@@ -13,10 +13,10 @@ Jason is a medical student and his research topic is Dementias. He needs to exam
 1. Jason visits the *Search* page.
 1. He fills the *term* field.
 1. He clicks on the *date* field.
-1. He clicks the *search* button.
 1. He first selects the beginning date, then the end date.
 1. He receives a warning stating there is no article existing between these dates.
 1. He rearranges the date range.
+1. He clicks the *search* button.
 1. The system displays the articles in chronological order. 
 
 **Acceptance Criteria:**
@@ -30,4 +30,4 @@ Jason is a medical student and his research topic is Dementias. He needs to exam
 Users may try to choose a non-existing date or confuse the beginning and the end dates.
 * Users can be warned if a non-existing date is chosen.
 * The non-existing date would be invisible. 
-* The system might not allow the user to choose former date as the beginning date.
+* The system might not allow the user to choose a former date as the beginning date.
