@@ -19,4 +19,9 @@ Welcome to the Swe574-Group4 wiki!
 | `3` | Project plan update | 70 min. | Details and task durations updated | Ramazan Kilimci |
 | `3` | Scenario preparation | 40 min. | Scenario creation for searching with tag| Ahmet Helvaci |
 | `3` | New requirements | 40 min. | Requirements added for searching with tag | Ahmet Helvaci |
-| Total|| 1125 min. |
+| `3` | Scenario preparation| 60 min.| Improved search feature created  | Alper Pazarlıoğlu| 
+| `3` | Scenario preparation| 60 min.| Recommendation suggestion feature created | Alper Pazarlıoğlu|
+| `3` | Local Deployment | 75 min.| Initial local deployment and database construction | Alper Pazarlıoğlu| 
+| `3` | Mockup preparation| .. min.| Recommendation suggestion feature mockup created | Alper Pazarlıoğlu|
+
+| Total|| 1320 min. |
