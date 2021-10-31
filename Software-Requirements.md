@@ -8,11 +8,13 @@
 | |  `3.1.` User shall be able to filter date with the beginning and the end date.|Searching|
 | |  `3.2.` User shall be able to view article results in a chronological order.|Searching|
 | `4` |User shall be able to search multi-word keywords without separating the keywords if the login is successful.| Searching|
-| `5` |User shall be able to tag documents from [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) if the login is successful.|Tagging|
-| `6` |User shall be able to create semantic tags if the login is successful.|Tagging|
-| `7` |User shall have a view panel for activities in accordance with preferences if the login is successful.|Activity|
-| `8` |User shall follow users if the user logged in. | Activity |
-| `9` |User shall unfollow users if the user logged in. | Activity |
+| `5` |User shall be able to search with tags by adding tags in the advanced search.| Searching|
+| `6` |User shall be able to search with multiple tags.| Searching|
+| `7` |User shall be able to tag documents from [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) if the login is successful.|Tagging|
+| `8` |User shall be able to create semantic tags if the login is successful.|Tagging|
+| `9` |User shall have a view panel for activities in accordance with preferences if the login is successful.|Activity|
+| `10` |User shall follow users if the user logged in. | Activity |
+| `11` |User shall unfollow users if the user logged in. | Activity |
 
 | No | <div align="left" > System Requirements |  |
 | --- | --- |--- |
