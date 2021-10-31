@@ -1,7 +1,8 @@
 ### Mockup Tool and Template
 **Tool:** Draw.io  
-**Template File:**   
-**Shapes:**  
+**[Template File Link](https://github.com/Swe574-Group4/Swe574-Group4/blob/main/images/Search.drawio)**  
+**Shapes:**  Please import below shapes fro your mockups  
+***
 ![Shape](https://github.com/Swe574-Group4/Swe574-Group4/blob/main/images/mockup-shape.png)
 
 ***
