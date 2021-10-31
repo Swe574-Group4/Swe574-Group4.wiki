@@ -1,5 +1,5 @@
 ## Scenario
-Marie Curie is a researcher for Nobel Winners Science Association (NWSA). Her main interest field is the long-time effects of radioactivity on the human body. She wants to follow researchers who has the same interest. She wants to search for users based on one or more tags that the users created. Then she wants the system to allow her to follow the most relevant users. Also, she wants to unfollow a user if she thinks that the one is not relevant to her anymore.
+Marie Curie is a researcher for Nobel Winners Science Association (NWSA). Her main interest field is the long-time effects of radioactivity on the human body. She wants to follow researchers who have the same interest using one or more tags that the users created. Then she wants the system to allow her to follow the most relevant users. Also, she wants to unfollow a user if she thinks that the one is not relevant to her anymore.
 
 **User**: Marie Curie
 
@@ -9,13 +9,13 @@ Marie Curie is a researcher for Nobel Winners Science Association (NWSA). Her ma
 
 **Actions:**
 
-1. Marie goes to the *User Activity* page.
-1. She writes *radioactivity* into the tag field.
+1. Marie goes to the *User Search* page.
+1. She writes *radiation* and *reflux* into the tag field.
 1. She clicks the search button.
 1. The system displays related users to her.
-1. She finds out that the first user created these tags: *radioactive, radioactivity, polonium, radium.*
-1. She clicks the follow button.
-1. The system displays the user as *Followed*.
+1. She finds out that the three users created related tags: *radiation, laryngopharyngeal reflux or reflux*
+1. She clicks the follow button for these users.
+1. The system displays the user as *Following*.
 
 **Acceptance Criteria:**
 
