@@ -1,5 +1,5 @@
 ## Scenario
-Jason is a medical student and his research topic is Dementias. He needs to examine medical articles from a system dated between 1960-1980. Since the date range is quite big, the date filtering option would be nice for him. Moreover, he would like to have the search results in chronological order so that he can see the progress of Reflux Disease in time.
+Jason is a medical student and his research topic is Reflux. He needs to examine medical articles from a system dated between 1960-1980. Since the date range is quite big, the date filtering option would be nice for him. Moreover, he would like to have the search results in chronological order so that he can see the progress of Reflux Disease in time.
 
 
 **User**: Jason
