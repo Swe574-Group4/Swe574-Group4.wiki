@@ -18,6 +18,5 @@ Welcome to the Swe574-Group4 wiki!
 | `3` | Mockup preparation | 70 min. | Following Users mockup created | Ramazan Kilimci |
 | `3` | Project plan update | 70 min. | Details and task durations updated | Ramazan Kilimci |
 | `3` | Scenario creation for searching with tag | 40 min. | | Ahmet Helvaci |
-| `3` | Requirements added for searching with tag | 20 min. | | Ahmet Helvaci |
-
-| Total|| 925 min. |
+| `3` | Requirements added for searching with tag | 40 min. | | Ahmet Helvaci |
+| Total|| 1125 min. |
