@@ -11,7 +11,7 @@ Jason is a medical student and his research topic is Reflux. He needs to examine
 **Actions:**
 
 1. Jason visits the *Search* page.
-1. He fills the *term* field as *Reflux*.
+1. He fills the *title* field as *Reflux*.
 1. He clicks on the *date* field.
 1. He first selects the beginning date, then the end date.
 1. He receives a warning stating there is no article existing between these dates.
