@@ -9,6 +9,7 @@ Welcome to the Swe574-Group4 wiki!
 | `2` | Requirements elicitation | 60 min. |  | Ramazan Kilimci |
 | `2` | Scenario preparation | 60 min. | Following User Scenario created | Ramazan Kilimci |
 | `2` | Local deployment guide preparation | 80 min. | | Ramazan Kilimci |
+| `2` | Git merge and pull request workshop preparation to group members | 120 min. | | Ahmet Helvaci |
 | `3` | Local deployment troubleshoot with Alper | 110 min. | | Ramazan Kilimci |
 | `3` | Local deployment troubleshoot with Ramazan | 110 min. | | Alper Pazarlıoğlu |
 | `3` | W3C Annotation Model research | 140 min. | Reading & writing blog post | Ramazan Kilimci |
@@ -16,4 +17,7 @@ Welcome to the Swe574-Group4 wiki!
 | `3` | Mockup Template creation | 30 min. |  | Selin Kocakuşak|
 | `3` | Mockup preparation | 70 min. | Following Users mockup created | Ramazan Kilimci |
 | `3` | Project plan update | 70 min. | Details and task durations updated | Ramazan Kilimci |
+| `3` | Scenario creation for searching with tag | 40 min. | | Ahmet Helvaci |
+| `3` | Requirements added for searching with tag | 20 min. | | Ahmet Helvaci |
+
 | Total|| 925 min. |
