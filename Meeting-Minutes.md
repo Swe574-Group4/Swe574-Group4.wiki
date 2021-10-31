@@ -79,3 +79,22 @@
 
 ### Decisions/Actions
 - Allocation of scenarios
+
+## **MoM (31.10.2021)**
+### Attendees
+- Ahmet Tufan Helvacı
+- Alper Pazarlıoğlu
+- Ramazan Kilimci
+- Selin Kocakuşak
+- Umut Yılmaz
+
+### Agenda
+- Overview of scenarios and mockups
+- Overview of W3c activity Stream
+- Overview of the project plan
+- Overview of Git milestones 
+
+### Decisions/Actions
+- Combine user search and user activity under user activity
+- Add pagination feature to search results
+- Add additional classes to be determined from requirements to UML class diagram
