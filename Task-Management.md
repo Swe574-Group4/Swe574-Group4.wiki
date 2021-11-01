@@ -24,7 +24,9 @@ Welcome to the Swe574-Group4 wiki!
 | `3` | Scenario preparation| 60 min.| Recommendation suggestion feature created | Alper Pazarlıoğlu|
 | `3` | Local Deployment | 75 min.| Initial local deployment and database construction | Alper Pazarlıoğlu| 
 | `3` | Mockup preparation| 65 min.| Recommendation suggestion feature mockup created | Alper Pazarlıoğlu|
-| `3` | Scenario preparation | 45 min.| Tagging articles with highlighting crated | Umut Yılmaz| 
+| `3` | Scenario preparation | 45 min.| Tagging articles with highlighting scenario crated | Umut Yılmaz| 
+| `3` | Mockup preparation| 60 min.| Tagging articles with highlighting mockups crated | Umut Yılmaz|
 
 
-| Total|| 1470 min. |
+
+| Total|| 1530 min. |
