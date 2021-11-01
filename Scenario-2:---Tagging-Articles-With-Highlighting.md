@@ -1,5 +1,5 @@
 ## Scenario
-Robert Michael Angelo is a researcher for National Institutes of Health which is a US non-profit organization funding medicine research reflux. He wants to read recent articles related to the relationship between smoking and reflux. When he does the search on PubMed database, he filters the results as they would not be older than 3 years. He also wants to tag those articles after clicking them and seeing abstract part. He wants to highlight a certain part of the abstract text and complete tagging with this selected part. 
+Robert Michael Angelo is a researcher for National Institutes of Health which is a US non-profit organization funding medicine research. He wants to read recent articles related to the relationship between smoking and reflux. When he does the search on PubMed database, he filters the results as they would not be older than 3 years. He also wants to tag those articles after clicking them and seeing abstract part. He wants to highlight a certain part of the abstract text and complete tagging with this selected part. 
 
 **User**: Robert Michael Angelo
 
