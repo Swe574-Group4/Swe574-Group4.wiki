@@ -27,4 +27,4 @@ Welcome to the Swe574-Group4 wiki!
 | `3` | Scenario preparation | 45 min.| Tagging articles with highlighting crated | Umut Yılmaz| 
 
 
-| Total|| 1385 min. |
+| Total|| 1470 min. |
