@@ -10,6 +10,7 @@ Welcome to the Swe574-Group4 wiki!
 | `2` | Scenario preparation | 60 min. | Following User Scenario created | Ramazan Kilimci |
 | `2` | Local deployment guide preparation | 80 min. | | Ramazan Kilimci |
 | `2` | Git workshop| 120 min. |Git merge and pull request workshop preparation to group members | Ahmet Helvaci |
+| `2` | W3 User Activities Research | 40 min. | | Umut Yılmaz |
 | `3` | Local deployment troubleshoot with Alper | 110 min. | | Ramazan Kilimci |
 | `3` | Local deployment troubleshoot with Ramazan | 110 min. | | Alper Pazarlıoğlu |
 | `3` | W3C Annotation Model research | 140 min. | Reading & writing blog post | Ramazan Kilimci |
@@ -23,5 +24,7 @@ Welcome to the Swe574-Group4 wiki!
 | `3` | Scenario preparation| 60 min.| Recommendation suggestion feature created | Alper Pazarlıoğlu|
 | `3` | Local Deployment | 75 min.| Initial local deployment and database construction | Alper Pazarlıoğlu| 
 | `3` | Mockup preparation| 65 min.| Recommendation suggestion feature mockup created | Alper Pazarlıoğlu|
+| `3` | Scenario preparation | 45 min.| Tagging articles with highlighting crated | Umut Yılmaz| 
+
 
 | Total|| 1385 min. |
