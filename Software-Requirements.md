@@ -15,6 +15,11 @@
 | `9` |User shall have a view panel for activities in accordance with preferences if the login is successful.|Activity|
 | `10` |User shall follow users if the user logged in. | Activity |
 | `11` |User shall unfollow users if the user logged in. | Activity |
+| `12` |User shall able to see user profile page. | User Profile|
+| |  `12.1.` User shall be able to see tagged article by the user in their user profile page .|User Profile|
+| |  `12.2.` User shall be able to follow the user from the user profile page.|User Profile|
+| |  `12.3.` User shall be able go to the article page from the user profile  .|User Profile|
+
 
 | No | <div align="left" > System Requirements |  |
 | --- | --- |--- |
