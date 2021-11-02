@@ -13,3 +13,5 @@
 
 ### [Scenario 6: Semantic search with tags](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Scenario-6:-Semantic-search-with-tags)
 
+### [Scenario 7: Seeing user profile](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Scenario-7:-Seeing-user-profile)
+
