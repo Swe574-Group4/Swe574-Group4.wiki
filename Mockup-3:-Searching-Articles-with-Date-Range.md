@@ -2,7 +2,7 @@
 
 ***
 
-![Receive Error]()
+![Receive Error](https://github.com/Swe574-Group4/Swe574-Group4/blob/main/images/Search-Error.png)
 
 ***
 ![Change Date](https://github.com/Swe574-Group4/Swe574-Group4/blob/main/images/Change%20Date%20and%20Order.png)
