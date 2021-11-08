@@ -19,6 +19,12 @@
 | |  `12.1.` User shall be able to see tagged article by the user in their user profile page .|User Profile|
 | |  `12.2.` User shall be able to follow the user from the user profile page.|User Profile|
 | |  `12.3.` User shall be able go to the article page from the user profile  .|User Profile|
+| |  `12.4.` User shall be able to see number of followers that profile has  .|User Profile|
+| |  `12.5.` User shall be able to see number of users that profile follow .|User Profile|
+| |  `12.6.` User shall be able to see top used tags of a user .|User Profile|
+| |  `12.7.` User shall be able to see articles that profile tagged recenty .|User Profile|
+
+
 
 
 | No | <div align="left" > System Requirements |  |
