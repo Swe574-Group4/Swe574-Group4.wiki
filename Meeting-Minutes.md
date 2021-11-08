@@ -98,3 +98,22 @@
 - Combine user search and user activity under user activity
 - Add pagination feature to search results
 - Add additional classes to be determined from requirements to UML class diagram
+
+
+## **MoM (08.11.2021)**
+### Attendees
+- Ahmet Tufan Helvacı
+- Alper Pazarlıoğlu
+- Ramazan Kilimci
+- Selin Kocakuşak
+- Umut Yılmaz
+
+### Agenda
+- Determination of customer milestones
+- Overview scenarios and mockups
+- Overview of the project plan
+
+### Decisions/Actions
+- Decided on customer presentation milestones
+- Advanced tagging determined as using a single tag button to add wikidata tag, freetag and annotation. 
+The user could have the ability to just tag or use all three options.
