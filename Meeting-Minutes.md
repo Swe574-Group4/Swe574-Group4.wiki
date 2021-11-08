@@ -112,6 +112,7 @@
 - Determination of customer milestones
 - Overview scenarios and mockups
 - Overview of the project plan
+- Overview of devops pipelines
 
 ### Decisions/Actions
 - Decided on customer presentation milestones
