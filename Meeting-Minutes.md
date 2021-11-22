@@ -118,3 +118,31 @@
 - Decided on customer presentation milestones
 - Advanced tagging determined as using a single tag button to add wikidata tag, freetag and annotation. 
 The user could have the ability to just tag or use all three options.
+
+## **MoM (15.11.2021)**
+### Attendees
+- Ahmet Tufan Helvacı
+- Alper Pazarlıoğlu
+- Ramazan Kilimci
+- Selin Kocakuşak
+
+### Agenda
+- Tutorial on devops pipelines
+
+### Decisions/Actions
+
+## **MoM (22.11.2021)**
+### Attendees
+- Ahmet Tufan Helvacı
+- Alper Pazarlıoğlu
+- Ramazan Kilimci
+- Selin Kocakuşak
+- Umut Yılmaz
+
+### Agenda
+- Catch up with the team and revisit design decisions
+- Go over features and requirements
+- Evaluate and prioritize features for customer presentation
+
+### Decisions/Actions
+- Evaluated previous decisions for presentation to the customer.
