@@ -38,7 +38,9 @@ Welcome to the Swe574-Group4 wiki!
 | `3` | Mockup preparation| 65 min.| Recommendation suggestion feature mockup created | Alper Pazarlıoğlu|
 | `3` | Scenario preparation | 45 min.| Tagging articles with highlighting scenario crated | Umut Yılmaz| 
 | `3` | Mockup preparation| 60 min.| Tagging articles with highlighting mockups crated | Umut Yılmaz|
-| Total|| 985 min. |
+| `3` | Scenario preparation | 60 min.| Searching with the Date Field scenario created | Selin Kocakuşak| 
+| `3` | Mockup preparation| 60 min.| Searching with the Date Field mockups created | Selin Kocakuşak|
+| Total|| 1105 min. |
 
 ### Week 4
 
