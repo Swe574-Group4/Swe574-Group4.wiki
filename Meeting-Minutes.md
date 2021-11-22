@@ -146,3 +146,4 @@ The user could have the ability to just tag or use all three options.
 
 ### Decisions/Actions
 - Evaluated previous decisions for presentation to the customer.
+- Necessary actions will be taken by the task owners determined in the project plan. 
