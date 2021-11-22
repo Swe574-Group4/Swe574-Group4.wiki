@@ -1,16 +1,28 @@
 Welcome to the Swe574-Group4 wiki!
 
-
+### Week 1
 
 | Week |Task     | Duration | Type of work |  Assignee | 
 | --- | --- | --- | --- |--- |
 | `1` | Repository | 100 min.|Setting up repository | Team|
 | `1` | Wiki | 75 min.|Defining labels | Team | 
+| Total|| 175 min. |
+
+### Week 2
+
+| Week |Task     | Duration | Type of work |  Assignee | 
+| --- | --- | --- | --- |--- |
 | `2` | Requirements elicitation | 60 min. |  | Ramazan Kilimci |
 | `2` | Scenario preparation | 60 min. | Following User Scenario created | Ramazan Kilimci |
 | `2` | Local deployment guide preparation | 80 min. | | Ramazan Kilimci |
 | `2` | Git workshop| 120 min. |Git merge and pull request workshop preparation to group members | Ahmet Helvaci |
 | `2` | W3 User Activities Research | 40 min. | | Umut Yılmaz |
+| Total|| 360 min. |
+
+### Week 3
+
+| Week |Task     | Duration | Type of work |  Assignee | 
+| --- | --- | --- | --- |--- |
 | `3` | Local deployment troubleshoot with Alper | 110 min. | | Ramazan Kilimci |
 | `3` | Local deployment troubleshoot with Ramazan | 110 min. | | Alper Pazarlıoğlu |
 | `3` | W3C Annotation Model research | 140 min. | Reading & writing blog post | Ramazan Kilimci |
@@ -26,7 +38,10 @@ Welcome to the Swe574-Group4 wiki!
 | `3` | Mockup preparation| 65 min.| Recommendation suggestion feature mockup created | Alper Pazarlıoğlu|
 | `3` | Scenario preparation | 45 min.| Tagging articles with highlighting scenario crated | Umut Yılmaz| 
 | `3` | Mockup preparation| 60 min.| Tagging articles with highlighting mockups crated | Umut Yılmaz|
+| Total|| 985 min. |
 
+### Week 4
 
-
-| Total|| 1530 min. |
+| Week |Task     | Duration | Type of work |  Assignee | 
+| --- | --- | --- | --- |--- |
+| Total|| 0 min. |
