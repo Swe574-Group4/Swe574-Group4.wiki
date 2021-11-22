@@ -44,4 +44,15 @@ Welcome to the Swe574-Group4 wiki!
 
 | Week |Task     | Duration | Type of work |  Assignee | 
 | --- | --- | --- | --- |--- |
-| Total|| 0 min. |
+| `4` | Azure Devops Pipeline | 360 min. | Created pipelines for CI/CD  | Ramazan Kilimci |
+| `4` | Pipeline configuration | 300 min. | Configured pipeline according to the best practices  | Ramazan Kilimci |
+| `4` | DevOps presentation | 60 min. | Worked on devops presentation for the team  | Ramazan Kilimci |
+| `4` | Local deployment | 60 min. | Worked on Django local deployment with Selin | Ramazan Kilimci |
+| Total|| 780 min. |
+
+### Week 5
+
+| Week |Task     | Duration | Type of work |  Assignee | 
+| --- | --- | --- | --- |--- |
+| `5` | Local deployment | 40 min. | Worked on docker problem w/ Ahmet  | Ramazan Kilimci |
+| Total|| 40 min. |
