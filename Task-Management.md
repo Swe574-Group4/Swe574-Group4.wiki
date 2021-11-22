@@ -48,11 +48,14 @@ Welcome to the Swe574-Group4 wiki!
 | `4` | Pipeline configuration | 300 min. | Configured pipeline according to the best practices  | Ramazan Kilimci |
 | `4` | DevOps presentation | 60 min. | Worked on devops presentation for the team  | Ramazan Kilimci |
 | `4` | Local deployment | 60 min. | Worked on Django local deployment with Selin | Ramazan Kilimci |
-| Total|| 780 min. |
+| `4` | Search feature | 30 min. | Search feature discussion with Alper | Ramazan Kilimci |
+| Total|| 810 min. |
 
 ### Week 5
 
 | Week |Task     | Duration | Type of work |  Assignee | 
 | --- | --- | --- | --- |--- |
 | `5` | Local deployment | 40 min. | Worked on docker problem w/ Ahmet  | Ramazan Kilimci |
-| Total|| 40 min. |
+| `5` | User Activity | 120 min. | Worked on user activity architecture | Ramazan Kilimci |
+| `5` | Key Vault implementation | 80 min. | Worked on key vault implementation for env variables | Ramazan Kilimci |
+| Total|| 240 min. |
