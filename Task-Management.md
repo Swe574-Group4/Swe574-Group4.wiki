@@ -61,3 +61,12 @@ Welcome to the Swe574-Group4 wiki!
 | `5` | User Activity | 120 min. | Worked on user activity architecture | Ramazan Kilimci |
 | `5` | Key Vault implementation | 80 min. | Worked on key vault implementation for env variables | Ramazan Kilimci |
 | Total|| 240 min. |
+
+### Week 6
+
+| Week |Task     | Duration | Type of work |  Assignee | 
+| --- | --- | --- | --- |--- |
+| `6` | Search feature update | 205 min. | Search feature implementation update  | Ramazan Kilimci |
+| `6` | PostgreSQL local deployment problem | 90 min. | Worked on local deployment problem w/ Selin | Ramazan Kilimci |
+| `6` | Date search scenario discussion | 40 min. | Worked on date search scenario and Git PR w/ Selin | Ramazan Kilimci |
+| Total|| 335 min. |
