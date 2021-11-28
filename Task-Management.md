@@ -61,7 +61,7 @@ Welcome to the Swe574-Group4 wiki!
 | `5` | User Activity | 120 min. | Worked on user activity architecture | Ramazan Kilimci |
 | `5` | Key Vault implementation | 80 min. | Worked on key vault implementation for env variables | Ramazan Kilimci |
 | `5` | Django Setup | 50 min. | Django setup w/Umut | Alper Pazarlioglu & Umut Yılmaz|
-| Total|| 240 min. |
+| Total|| 290 min. |
 
 ### Week 6
 
@@ -73,4 +73,4 @@ Welcome to the Swe574-Group4 wiki!
 | `6` | Search feature update | 50 min. | Search feature PR testing and local database population | Alper Pazarlioglu |
 | `6` | Django Troubleshoot | 30 min. | Django/docker troubleshoot w/Umut | Alper Pazarlioglu & Umut Yılmaz|
 
-| Total|| 335 min. |
+| Total|| 415 min. |
