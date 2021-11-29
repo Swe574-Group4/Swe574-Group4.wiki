@@ -51,7 +51,9 @@ Welcome to the Swe574-Group4 wiki!
 | `4` | DevOps presentation | 60 min. | Worked on devops presentation for the team  | Ramazan Kilimci |
 | `4` | Local deployment | 60 min. | Worked on Django local deployment with Selin | Ramazan Kilimci |
 | `4` | Search feature | 30 min. | Search feature discussion with Alper | Ramazan Kilimci & Alper Pazarlioglu|
-| Total|| 810 min. |
+| `4` | Search user profile | 60 min. | Search feature discussion with Team members| Ahmet Helvaci|
+| `4` | Local run | 130 min. | Local errors fixed on local installation done| Ahmet Helvaci|
+| Total|| 1000 min. |
 
 ### Week 5
 
@@ -61,7 +63,10 @@ Welcome to the Swe574-Group4 wiki!
 | `5` | User Activity | 120 min. | Worked on user activity architecture | Ramazan Kilimci |
 | `5` | Key Vault implementation | 80 min. | Worked on key vault implementation for env variables | Ramazan Kilimci |
 | `5` | Django Setup | 50 min. | Django setup w/Umut | Alper Pazarlioglu & Umut Yılmaz|
-| Total|| 290 min. |
+| `5` | Python and Django workshop | 150 min. | Python and Django basics learned | Ahmet Helvaci|
+| `5` | Docker error on windows | 120 min. | Docker stop working so I installed again| Ahmet Helvaci|
+| `5` | Search user page frontend implementation | 300 min. | Search user page fe implemented| Ahmet Helvaci|
+| Total|| 710 min. |
 
 ### Week 6
 
@@ -72,5 +77,6 @@ Welcome to the Swe574-Group4 wiki!
 | `6` | Date search scenario discussion | 40 min. | Worked on date search scenario and Git PR w/ Selin | Ramazan Kilimci |
 | `6` | Search feature update | 50 min. | Search feature PR testing and local database population | Alper Pazarlioglu |
 | `6` | Django Troubleshoot | 30 min. | Django/docker troubleshoot w/Umut | Alper Pazarlioglu & Umut Yılmaz|
-
-| Total|| 415 min. |
+| `5` | Search user page backend implementation | 240 min. | Search user page be implemented| Ahmet Helvaci|
+| `5` | User profile page fe initialized | 120 min. | User profile page implementation started| Ahmet Helvaci|
+| Total|| 775 min. |
