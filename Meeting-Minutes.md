@@ -147,3 +147,21 @@ The user could have the ability to just tag or use all three options.
 ### Decisions/Actions
 - Evaluated previous decisions for presentation to the customer.
 - Necessary actions will be taken by the task owners determined in the project plan. 
+
+
+## **MoM (29.11.2021)**
+### Attendees
+- Ahmet Tufan Helvacı
+- Alper Pazarlıoğlu
+- Ramazan Kilimci
+- Selin Kocakuşak
+- Umut Yılmaz
+
+### Agenda
+- Customer presentation
+- Present advanced search, user profile, and annotation features.
+
+### Decisions/Actions
+- Annotation feature: Create a section on top of the annotation box to display the selected text. Add an exit button next to the annotation section to cancel annotation feature. 
+- Revise search feature to utilize annotation information to provide more comprehensive search.
+- Merge annotation and tag model 
