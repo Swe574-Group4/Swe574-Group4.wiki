@@ -55,7 +55,6 @@ Welcome to the Swe574-Group4 wiki!
 | `4` | Local run | 130 min. | Local errors fixed on local installation done| Ahmet Helvaci|
 | `4` | Local deployment  | 90 min. | Searched about Azure cloud, how to deploy | Umut Yılmaz|
 | `4` | Article Tagging Page | 45 min. | Learned about Django web framework| Umut Yılmaz|
-
 | Total|| 1135 min. |
 
 ### Week 5
@@ -71,7 +70,6 @@ Welcome to the Swe574-Group4 wiki!
 | `5` | Search user page frontend implementation | 300 min. | Search user page fe implemented| Ahmet Helvaci|
 | `5` | Learning Django | 90 min. | Learned about Django web framework| Umut Yılmaz|
 | `5` | Django Setup | 50 min. | Django setup w/Alper| Umut Yılmaz|
-
 | Total|| 850 min. |
 
 ### Week 6
@@ -83,9 +81,18 @@ Welcome to the Swe574-Group4 wiki!
 | `6` | Date search scenario discussion | 40 min. | Worked on date search scenario and Git PR w/ Selin | Ramazan Kilimci |
 | `6` | Search feature update | 50 min. | Search feature PR testing and local database population | Alper Pazarlioglu |
 | `6` | Django Troubleshoot | 30 min. | Django/docker troubleshoot w/Umut | Alper Pazarlioglu & Umut Yılmaz|
-| `5` | Search user page backend implementation | 240 min. | Search user page be implemented| Ahmet Helvaci|
-| `5` | User profile page fe initialized | 120 min. | User profile page implementation started| Ahmet Helvaci|
+| `6` | Search user page backend implementation | 240 min. | Search user page be implemented| Ahmet Helvaci|
+| `6` | User profile page fe initialized | 120 min. | User profile page implementation started| Ahmet Helvaci|
 | `6` | Further research on frontend implementation  | 45 min. | Features to be used on Article Tagging Page searched |Umut Yılmaz|
 | `6` | Article Tagging Page frontend implementation | 180 min. | Tagging feature implementation update | Umut Yılmaz|
-
 | Total|| 1000 min. |
+
+
+### Week 7
+
+| Week |Task     | Duration | Type of work |  Assignee | 
+| --- | --- | --- | --- |--- |
+| `7` | Fixing local error | 180 min. | Fixing local error for Pycharm ide  | Ahmet Helvaci |
+| `8` | Front end implementation | 220 min. | Making UI better for user search and profile page | Ahmet Helvaci |
+| Total|| 400 min. |
+
