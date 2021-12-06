@@ -94,5 +94,9 @@ Welcome to the Swe574-Group4 wiki!
 | --- | --- | --- | --- |--- |
 | `7` | Fixing local error | 180 min. | Fixing local error for Pycharm ide  | Ahmet Helvaci |
 | `7` | Front end implementation | 220 min. | Making UI better for user search and profile page | Ahmet Helvaci |
-| Total|| 400 min. |
+| `7` | Article Tagging Page backend implementation | 150 min. | Implementation of annotation feature by highlighting  | Umut Yılmaz |
+| `7` | Article Tagging Page frontend implementation | 120 min. | Preparing responsive UI for article detail page suitable to annotation  | Umut Yılmaz |
+| `7` | Solving local deployment problems | 40 min. | Local errors fixed | Umut Yılmaz |
+
+| Total|| 710 min. |
 
