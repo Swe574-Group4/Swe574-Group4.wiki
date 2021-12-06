@@ -93,6 +93,6 @@ Welcome to the Swe574-Group4 wiki!
 | Week |Task     | Duration | Type of work |  Assignee | 
 | --- | --- | --- | --- |--- |
 | `7` | Fixing local error | 180 min. | Fixing local error for Pycharm ide  | Ahmet Helvaci |
-| `8` | Front end implementation | 220 min. | Making UI better for user search and profile page | Ahmet Helvaci |
+| `7` | Front end implementation | 220 min. | Making UI better for user search and profile page | Ahmet Helvaci |
 | Total|| 400 min. |
 
