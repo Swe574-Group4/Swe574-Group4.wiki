@@ -97,6 +97,8 @@ Welcome to the Swe574-Group4 wiki!
 | `7` | Article Tagging Page backend implementation | 150 min. | Implementation of annotation feature by highlighting  | Umut Yılmaz |
 | `7` | Article Tagging Page frontend implementation | 120 min. | Preparing responsive UI for article detail page suitable to annotation  | Umut Yılmaz |
 | `7` | Solving local deployment problems | 40 min. | Local errors fixed | Umut Yılmaz |
+| `7` | Following articles feature | 240 min. | Backend implementation for following articles feature  | Alper Pazarlioglu |
+| `7` | Following articles feature | 40 min. | Favorite article URL error troubleshoot | Alper & Ramazan |
 
-| Total|| 710 min. |
+| Total|| 990 min. |
 
