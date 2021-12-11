@@ -164,4 +164,24 @@ The user could have the ability to just tag or use all three options.
 ### Decisions/Actions
 - Annotation feature: Create a section on top of the annotation box to display the selected text. Add an exit button next to the annotation section to cancel annotation feature. 
 - Revise search feature to utilize annotation information to provide more comprehensive search.
-- Merge annotation and tag model 
+- Merge annotation and tag model
+
+## **MoM (06.12.2021)**
+### Attendees
+- Ahmet Tufan Helvacı
+- Alper Pazarlıoğlu
+- Ramazan Kilimci
+- Selin Kocakuşak
+- Umut Yılmaz
+
+### Agenda
+- Project overview
+
+### Decisions/Actions
+- Update project plan
+- Update milestones to reflect project plan
+- Finish user page and user search feature
+- Edit reverse date sorting and date parsing issues in advanced search
+- Complete annodatation feature
+- Complete follow article feature 
+- Assigned pagination for next sprint 
