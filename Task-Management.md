@@ -102,3 +102,12 @@ Welcome to the Swe574-Group4 wiki!
 
 | Total|| 990 min. |
 
+### Week 7
+
+| Week |Task     | Duration | Type of work |  Assignee | 
+| --- | --- | --- | --- |--- |
+| `8` | Following articles feature | 100 min. | Favouriting and unfavoriting articles to the database  | Alper Pazarlioglu |
+| `8` | Following articles feature | 40 min. | Diffentiating tag and favorite post methods in details view | Alper  |
+| `8` | Tag feature | 20 min. | Troubleshooting differentiation of post methods in details view | Alper & Ramazan & Umut |
+
+| Total|| min. |
