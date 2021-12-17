@@ -99,15 +99,17 @@ Welcome to the Swe574-Group4 wiki!
 | `7` | Solving local deployment problems | 40 min. | Local errors fixed | Umut Yılmaz |
 | `7` | Following articles feature | 240 min. | Backend implementation for following articles feature  | Alper Pazarlioglu |
 | `7` | Following articles feature | 40 min. | Favorite article URL error troubleshoot | Alper & Ramazan |
+| `7` | Following users feature | 330 min. | Implement backend for following users  | Ramazan Kilimci |
+| `7` | Activity streams | 70 min. | Tried Django Activity Streams 2.0  | Ramazan Kilimci |
+| Total| 1390 min. |
 
-| Total|| 990 min. |
-
-### Week 7
+### Week 8
 
 | Week |Task     | Duration | Type of work |  Assignee | 
 | --- | --- | --- | --- |--- |
 | `8` | Following articles feature | 100 min. | Favouriting and unfavoriting articles to the database  | Alper Pazarlioglu |
 | `8` | Following articles feature | 40 min. | Diffentiating tag and favorite post methods in details view | Alper  |
 | `8` | Tag feature | 20 min. | Troubleshooting differentiation of post methods in details view | Alper & Ramazan & Umut |
-
-| Total|| min. |
+| `8` | Following users feature | 120 min. | Implement frontend for following users  | Ramazan Kilimci |
+| `8` | Activity streams 2.0 | 300 min. | Implement system-wide act. stream using ContentType  | Ramazan Kilimci |
+| Total| 580 min. |
