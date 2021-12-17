@@ -113,3 +113,10 @@ Welcome to the Swe574-Group4 wiki!
 | `8` | Following users feature | 120 min. | Implement frontend for following users  | Ramazan Kilimci |
 | `8` | Activity streams 2.0 | 300 min. | Implement system-wide act. stream using ContentType  | Ramazan Kilimci |
 | Total| 580 min. |
+
+### Week 9
+
+| Week |Task     | Duration | Type of work |  Assignee | 
+| --- | --- | --- | --- |--- |
+| `8` | Activity streams JSONLD | 45 min. | Research on converting inputs to JSONLD  | Ramazan Kilimci |
+| Total| 45 min. |
