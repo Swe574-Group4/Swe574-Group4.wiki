@@ -101,7 +101,7 @@ Welcome to the Swe574-Group4 wiki!
 | `7` | Following articles feature | 40 min. | Favorite article URL error troubleshoot | Alper & Ramazan |
 | `7` | Following users feature | 330 min. | Implement backend for following users  | Ramazan Kilimci |
 | `7` | Activity streams | 70 min. | Tried Django Activity Streams 2.0  | Ramazan Kilimci |
-| Total| 1390 min. |
+| Total|| 1390 min. |
 
 ### Week 8
 
@@ -112,11 +112,11 @@ Welcome to the Swe574-Group4 wiki!
 | `8` | Tag feature | 20 min. | Troubleshooting differentiation of post methods in details view | Alper & Ramazan & Umut |
 | `8` | Following users feature | 120 min. | Implement frontend for following users  | Ramazan Kilimci |
 | `8` | Activity streams 2.0 | 300 min. | Implement system-wide act. stream using ContentType  | Ramazan Kilimci |
-| Total| 580 min. |
+| Total|| 580 min. |
 
 ### Week 9
 
 | Week |Task     | Duration | Type of work |  Assignee | 
 | --- | --- | --- | --- |--- |
 | `8` | Activity streams JSONLD | 45 min. | Research on converting inputs to JSONLD  | Ramazan Kilimci |
-| Total| 45 min. |
+| Total|| 45 min. |
