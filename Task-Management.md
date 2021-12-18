@@ -118,5 +118,12 @@ Welcome to the Swe574-Group4 wiki!
 
 | Week |Task     | Duration | Type of work |  Assignee | 
 | --- | --- | --- | --- |--- |
-| `8` | Activity streams JSONLD | 45 min. | Research on converting inputs to JSONLD  | Ramazan Kilimci |
-| Total|| 45 min. |
+| `9` | Activity streams JSONLD | 45 min. | Research on converting inputs to JSONLD  | Ramazan Kilimci |
+| `9` | Django migration problem | 60 min. | Worked on inconsistent migration history  | Ramazan Kilimci |
+| `9` | Activity streams JSONField implementation | 150 min. | Implemented JSONField  | Ramazan Kilimci |
+| `9` | Bug on Activity Streams | 50 min. | Worked on dict' object has no attribute '_meta'  | Ramazan Kilimci |
+| `9` | Bug on Activity Streams | 20 min. | Worked on Object of type datetime is not JSON serializable  | Ramazan Kilimci |
+| `9` | Date sort discussion | 45 min. | Worked with Selin on this feature  | Ramazan & Selin |
+| `9` | User Follow feature optimization | 60 min. | Worked on model and choices option  | Ramazan Kilimci |
+| `9` | Search activity JSON update | 75 min. | Worked on JSON serialization of Search model  | Ramazan Kilimci |
+| Total|| 505 min. |
