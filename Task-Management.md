@@ -108,7 +108,7 @@ Welcome to the Swe574-Group4 wiki!
 | Week |Task     | Duration | Type of work |  Assignee | 
 | --- | --- | --- | --- |--- |
 | `8` | Following articles feature | 100 min. | Favouriting and unfavoriting articles to the database  | Alper Pazarlioglu |
-| `8` | Following articles feature | 40 min. | Diffentiating tag and favorite post methods in details view | Alper  |
+| `8` | Following articles feature | 40 min. | Diffentiating tag and favorite post methods in details view | Alper Pazarlioglu |
 | `8` | Tag feature | 20 min. | Troubleshooting differentiation of post methods in details view | Alper & Ramazan & Umut |
 | `8` | Following users feature | 120 min. | Implement frontend for following users  | Ramazan Kilimci |
 | `8` | Activity streams 2.0 | 300 min. | Implement system-wide act. stream using ContentType  | Ramazan Kilimci |
@@ -126,4 +126,5 @@ Welcome to the Swe574-Group4 wiki!
 | `9` | Date sort discussion | 45 min. | Worked with Selin on this feature  | Ramazan & Selin |
 | `9` | User Follow feature optimization | 60 min. | Worked on model and choices option  | Ramazan Kilimci |
 | `9` | Search activity JSON update | 75 min. | Worked on JSON serialization of Search model  | Ramazan Kilimci |
-| Total|| 505 min. |
+| `9` | Following articles feature | 140 min. | Post Resubmission Ajax resolve test | Alper Pazarlioglu |
+| Total|| 645 min. |
