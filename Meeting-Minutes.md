@@ -185,3 +185,38 @@ The user could have the ability to just tag or use all three options.
 - Complete annodatation feature
 - Complete follow article feature 
 - Assigned pagination for next sprint 
+
+## **MoM (13.12.2021)**
+### Attendees
+- Ahmet Tufan Helvacı
+- Alper Pazarlıoğlu
+- Ramazan Kilimci
+- Selin Kocakuşak
+- Umut Yılmaz
+
+### Agenda
+- Project overview
+- evaluate progress
+
+### Decisions/Actions
+-Annotation should follow predetermined standards. 
+- Activity stream will utilize Json LD schema
+
+## **MoM (20.12.2021)**
+### Attendees
+- Ahmet Tufan Helvacı
+- Alper Pazarlıoğlu
+- Ramazan Kilimci
+- Selin Kocakuşak
+- Umut Yılmaz
+
+### Agenda
+- Project overview
+- Evaluate progress
+
+### Decisions/Actions
+- Search feature should incorporate added annotations in searching.
+- Devise search feature test for articles with annotation where the annotation is not mentioned in the title or text body.
+- Create an application dedicated only for annotations and store in json format
+- User activity will not be presented on a seperate page but rather displayed on the home page
+- User activity will list activity conducted after the last login of the user.
