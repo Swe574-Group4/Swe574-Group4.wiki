@@ -220,3 +220,16 @@ The user could have the ability to just tag or use all three options.
 - Create an application dedicated only for annotations and store in json format
 - User activity will not be presented on a seperate page but rather displayed on the home page
 - User activity will list activity conducted after the last login of the user.
+
+## **MoM (27.12.2021)**
+### Attendees
+- Ahmet Tufan Helvacı
+- Alper Pazarlıoğlu
+- Selin Kocakuşak
+- Umut Yılmaz
+
+### Agenda
+- Final deliverable
+
+### Decisions/Actions
+-Set the final deliverable and demo date as 09.01.2022
