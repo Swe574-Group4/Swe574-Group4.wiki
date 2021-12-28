@@ -128,3 +128,18 @@ Welcome to the Swe574-Group4 wiki!
 | `9` | Search activity JSON update | 75 min. | Worked on JSON serialization of Search model  | Ramazan Kilimci |
 | `9` | Following articles feature | 140 min. | Post Resubmission Ajax resolve test | Alper Pazarlioglu |
 | Total|| 645 min. |
+
+### Week 10
+
+| Week |Task     | Duration | Type of work |  Assignee | 
+| --- | --- | --- | --- |--- |
+| `10` | NULL| 0 min. | NULL  | NULL |
+| Total|| 0 min. |
+
+### Week 11
+
+| Week |Task     | Duration | Type of work |  Assignee | 
+| --- | --- | --- | --- |--- |
+| `11` | Jquery Follow button bug | 90 min. | Worked on the bug  | Ramazan Kilimci |
+| `11` | Final report template | 15 min. | Updated and uploaded the template  | Ramazan Kilimci |
+| Total|| 105 min. |
