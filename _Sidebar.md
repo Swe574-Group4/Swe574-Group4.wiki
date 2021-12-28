@@ -13,4 +13,4 @@
 * 🧾[Project Plan](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Project-Plan)
 * Deployment
     * [Local Deployment](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Deployment-Guide)
-
+* ⏳[Final Report](https://drive.google.com/drive/folders/1y51WuMK9GRh5_RZaBcAbw_U_HbdJcNcZ?usp=sharing)
