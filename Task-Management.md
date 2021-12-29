@@ -142,4 +142,6 @@ Welcome to the Swe574-Group4 wiki!
 | --- | --- | --- | --- |--- |
 | `11` | Jquery Follow button bug | 90 min. | Worked on the bug  | Ramazan Kilimci |
 | `11` | Final report template | 15 min. | Updated and uploaded the template  | Ramazan Kilimci |
-| Total|| 105 min. |
+| `11` | JSON deserialization | 45 min. |  | Ramazan Kilimci |
+| `11` | User activity UI + Datetime bug | 60 min. |  | Ramazan Kilimci |
+| Total|| 210 min. |
