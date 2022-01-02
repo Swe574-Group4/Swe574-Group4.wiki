@@ -112,7 +112,10 @@ Welcome to the Swe574-Group4 wiki!
 | `8` | Tag feature | 20 min. | Troubleshooting differentiation of post methods in details view | Alper & Ramazan & Umut |
 | `8` | Following users feature | 120 min. | Implement frontend for following users  | Ramazan Kilimci |
 | `8` | Activity streams 2.0 | 300 min. | Implement system-wide act. stream using ContentType  | Ramazan Kilimci |
-| Total|| 580 min. |
+| `8` | JsonLD Annotation model | 120 min. | Research for how to implement JsonLD Annotation model   | Umut Yılmaz |
+| `8` | JsonLD Annotation model | 90 min. | Implementation of JsonLD Annotation model  | Umut Yılmaz |
+
+| Total|| 790 min. |
 
 ### Week 9
 
@@ -127,7 +130,10 @@ Welcome to the Swe574-Group4 wiki!
 | `9` | User Follow feature optimization | 60 min. | Worked on model and choices option  | Ramazan Kilimci |
 | `9` | Search activity JSON update | 75 min. | Worked on JSON serialization of Search model  | Ramazan Kilimci |
 | `9` | Following articles feature | 140 min. | Post Resubmission Ajax resolve test | Alper Pazarlioglu |
-| Total|| 645 min. |
+| `9` | Annotation feature | 180 min. | Creating methods for saving annotations in database in JsonLD format | Umut Yılmaz |
+| `9` | Annotation feature | 120 min. | Creating another table in the database different from medicles for annotation | Umut Yılmaz |
+
+| Total|| 945 min. |
 
 ### Week 10
 
@@ -144,4 +150,7 @@ Welcome to the Swe574-Group4 wiki!
 | `11` | Final report template | 15 min. | Updated and uploaded the template  | Ramazan Kilimci |
 | `11` | JSON deserialization | 45 min. |  | Ramazan Kilimci |
 | `11` | User activity UI + Datetime bug | 60 min. |  | Ramazan Kilimci |
-| Total|| 210 min. |
+| `11` | Annotation feature | 80 min. | Solving bugs (wrong start-end indices) for text position selector   | Umut Yılmaz |
+| `11` | Annotation feature | 60 min. | Solving bugs for showing user the previously annotated parts when she navigates to the detail of an article | Umut Yılmaz |
+
+| Total|| 350 min. |
