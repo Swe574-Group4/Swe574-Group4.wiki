@@ -130,6 +130,7 @@ Welcome to the Swe574-Group4 wiki!
 | `9` | User Follow feature optimization | 60 min. | Worked on model and choices option  | Ramazan Kilimci |
 | `9` | Search activity JSON update | 75 min. | Worked on JSON serialization of Search model  | Ramazan Kilimci |
 | `9` | Following articles feature | 140 min. | Post Resubmission Ajax resolve test | Alper Pazarlioglu |
+| `9` | Bug on Activity Streams | 40 min. | Revised action utils to include articles details | Alper Pazarlioglu & Ramazan Kilimci|
 | `9` | Annotation feature | 180 min. | Creating methods for saving annotations in database in JsonLD format | Umut Yılmaz |
 | `9` | Annotation feature | 120 min. | Creating another table in the database different from medicles for annotation | Umut Yılmaz |
 
@@ -139,8 +140,11 @@ Welcome to the Swe574-Group4 wiki!
 
 | Week |Task     | Duration | Type of work |  Assignee | 
 | --- | --- | --- | --- |--- |
-| `10` | NULL| 0 min. | NULL  | NULL |
-| Total|| 0 min. |
+| `10` | Bug on Activity Streams | 60 min. |  Revised action app to create and delete action related to article follow| Alper Pazarlioglu |
+| `10` | Following articles feature revision| 130 min. |  Updated favorite view to the changes related to activity stream format. (JsonLD format and simplified db model) | Alper Pazarlioglu |
+| `10` | Database issue| 40 min. |  Resolved database migration and retrieval issue| Alper Pazarlioglu |
+| `10` | Following articles feature | 50 min. | Implemented favorites list | Alper Pazarlioglu |
+| Total|| 280 min. |
 
 ### Week 11
 
@@ -152,5 +156,6 @@ Welcome to the Swe574-Group4 wiki!
 | `11` | User activity UI + Datetime bug | 60 min. |  | Ramazan Kilimci |
 | `11` | Annotation feature | 80 min. | Solving bugs (wrong start-end indices) for text position selector   | Umut Yılmaz |
 | `11` | Annotation feature | 60 min. | Solving bugs for showing user the previously annotated parts when she navigates to the detail of an article | Umut Yılmaz |
+| `11` | Pagination | 110 min. | Implemented pagination to the main search feature | Alper Pazarlioglu |
 
 | Total|| 350 min. |
