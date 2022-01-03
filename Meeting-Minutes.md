@@ -232,4 +232,5 @@ The user could have the ability to just tag or use all three options.
 - Final deliverable
 
 ### Decisions/Actions
--Set the final deliverable and demo date as 09.01.2022
+- Set the final deliverable and demo date as 09.01.2022
+- Create a scenario general to demonstrate the implemented features
