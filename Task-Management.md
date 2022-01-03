@@ -134,7 +134,7 @@ Welcome to the Swe574-Group4 wiki!
 | `9` | Annotation feature | 180 min. | Creating methods for saving annotations in database in JsonLD format | Umut Yılmaz |
 | `9` | Annotation feature | 120 min. | Creating another table in the database different from medicles for annotation | Umut Yılmaz |
 
-| Total|| 945 min. |
+| Total|| 985 min. |
 
 ### Week 10
 
@@ -158,4 +158,4 @@ Welcome to the Swe574-Group4 wiki!
 | `11` | Annotation feature | 60 min. | Solving bugs for showing user the previously annotated parts when she navigates to the detail of an article | Umut Yılmaz |
 | `11` | Pagination | 110 min. | Implemented pagination to the main search feature | Alper Pazarlioglu |
 
-| Total|| 350 min. |
+| Total|| 460 min. |
