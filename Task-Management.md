@@ -114,7 +114,6 @@ Welcome to the Swe574-Group4 wiki!
 | `8` | Activity streams 2.0 | 300 min. | Implement system-wide act. stream using ContentType  | Ramazan Kilimci |
 | `8` | JsonLD Annotation model | 120 min. | Research for how to implement JsonLD Annotation model   | Umut Yılmaz |
 | `8` | JsonLD Annotation model | 90 min. | Implementation of JsonLD Annotation model  | Umut Yılmaz |
-
 | Total|| 790 min. |
 
 ### Week 9
@@ -133,7 +132,6 @@ Welcome to the Swe574-Group4 wiki!
 | `9` | Bug on Activity Streams | 40 min. | Revised action utils to include articles details | Alper Pazarlioglu & Ramazan Kilimci|
 | `9` | Annotation feature | 180 min. | Creating methods for saving annotations in database in JsonLD format | Umut Yılmaz |
 | `9` | Annotation feature | 120 min. | Creating another table in the database different from medicles for annotation | Umut Yılmaz |
-
 | Total|| 985 min. |
 
 ### Week 10
@@ -157,5 +155,4 @@ Welcome to the Swe574-Group4 wiki!
 | `11` | Annotation feature | 80 min. | Solving bugs (wrong start-end indices) for text position selector   | Umut Yılmaz |
 | `11` | Annotation feature | 60 min. | Solving bugs for showing user the previously annotated parts when she navigates to the detail of an article | Umut Yılmaz |
 | `11` | Pagination | 110 min. | Implemented pagination to the main search feature | Alper Pazarlioglu |
-
-| Total|| 460 min. |
+| Total | | 460 min. |
