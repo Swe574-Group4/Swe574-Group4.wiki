@@ -158,4 +158,17 @@ Welcome to the Swe574-Group4 wiki!
 | `11` | Annotation feature | 80 min. | Solving bugs (wrong start-end indices) for text position selector   | Umut Yılmaz |
 | `11` | Annotation feature | 60 min. | Solving bugs for showing user the previously annotated parts when she navigates to the detail of an article | Umut Yılmaz |
 | `11` | Pagination | 110 min. | Implemented pagination to the main search feature | Alper Pazarlioglu |
-| Total | | 460 min. |
+| `11` | User activity improvements | 75 min. | Worked on the bugs  | Ramazan Kilimci |
+| `11` | Activity page migration + date comparison of activities | 75 min. |  | Ramazan Kilimci |
+| `11` | JSON deserialization of user activities | 45 min. |  | Ramazan Kilimci |
+| Total | | 655 min. |
+
+### Week 12
+
+| Week |Task     | Duration | Type of work |  Assignee | 
+| --- | --- | --- | --- |--- |
+| `12` | Annotation activity implementation | 115 min. | Worked on implementation and its bugs  | Ramazan Kilimci |
+| `12` | Test Case preparation | 110 min. | Prepared and tested cases  | Ramazan Kilimci |
+| `12` | Prepare design docs | 40 min. |  | Ramazan Kilimci |
+| `12` | Solved merge issues | 35 min. |  | Ramazan Kilimci |
+| Total | | 300 min. |
