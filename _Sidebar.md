@@ -11,6 +11,7 @@
      * [Mockups](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Mockups)  
      * [UML Diagrams](https://github.com/Swe574-Group4/Swe574-Group4/wiki/UML-Diagrams)
      * [Activity Streams JSON-LD](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Activity-Streams-JSON-LD)
+     * [Annotation Model JSON-LD](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Web-Annotation-Data-Model-JSON-LD)
 * 🧾[Project Plan](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Project-Plan)
 * Deployment
     * [Local Deployment](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Deployment-Guide)
