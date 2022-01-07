@@ -72,7 +72,7 @@ Welcome to the Swe574-Group4 wiki!
 | `5` | Learning Django | 90 min. | Learned about Django web framework| Umut Yılmaz|
 | `5` | Django Setup | 50 min. | Django setup w/Alper| Umut Yılmaz|
 | `5` | Docker problem fixed | 120 min. | Docker setup problem fixed with Ramazan| Selin Kocakuşak|
-| Total|| 970 min. |
+| Total|| 1120 min. |
 
 ### Week 6
 
