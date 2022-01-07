@@ -55,7 +55,8 @@ Welcome to the Swe574-Group4 wiki!
 | `4` | Local run | 130 min. | Local errors fixed on local installation done| Ahmet Helvaci|
 | `4` | Local deployment  | 90 min. | Searched about Azure cloud, how to deploy | Umut Yılmaz|
 | `4` | Article Tagging Page | 45 min. | Learned about Django web framework| Umut Yılmaz|
-| Total|| 1135 min. |
+| `4` | Attempt to fix docker. | 150 min. | Some errors after docker compose up are fixed | Selin Kocakuşak|
+| Total|| 1285 min. |
 
 ### Week 5
 
@@ -70,7 +71,8 @@ Welcome to the Swe574-Group4 wiki!
 | `5` | Search user page frontend implementation | 300 min. | Search user page fe implemented| Ahmet Helvaci|
 | `5` | Learning Django | 90 min. | Learned about Django web framework| Umut Yılmaz|
 | `5` | Django Setup | 50 min. | Django setup w/Alper| Umut Yılmaz|
-| Total|| 850 min. |
+| `5` | Docker problem fixed | 120 min. | Docker setup problem fixed with Ramazan| Selin Kocakuşak|
+| Total|| 970 min. |
 
 ### Week 6
 
@@ -85,7 +87,8 @@ Welcome to the Swe574-Group4 wiki!
 | `6` | User profile page fe initialized | 120 min. | User profile page implementation started| Ahmet Helvaci|
 | `6` | Further research on frontend implementation  | 45 min. | Features to be used on Article Tagging Page searched |Umut Yılmaz|
 | `6` | Article Tagging Page frontend implementation | 180 min. | Tagging feature implementation update | Umut Yılmaz|
-| Total|| 1000 min. |
+| `6` | Advanced search frontend implementation | 100 min. | Frontend and basic draft of advanced search is implemented. | Selin Kocakuşak|
+| Total|| 1100 min. |
 
 
 ### Week 7
@@ -101,7 +104,8 @@ Welcome to the Swe574-Group4 wiki!
 | `7` | Following articles feature | 40 min. | Favorite article URL error troubleshoot | Alper & Ramazan |
 | `7` | Following users feature | 330 min. | Implement backend for following users  | Ramazan Kilimci |
 | `7` | Activity streams | 70 min. | Tried Django Activity Streams 2.0  | Ramazan Kilimci |
-| Total|| 1390 min. |
+| `7` | Advanced search | 180 min. | Advanced search date range implementation  | Selin Kocakuşak |
+| Total|| 1570 min. |
 
 ### Week 8
 
@@ -115,7 +119,8 @@ Welcome to the Swe574-Group4 wiki!
 | `8` | JsonLD Annotation model | 120 min. | Research for how to implement JsonLD Annotation model   | Umut Yılmaz |
 | `8` | JsonLD Annotation model | 90 min. | Implementation of JsonLD Annotation model  | Umut Yılmaz |
 | `8` | User profile development | 180 min. | Implementation of user profile page  | Ahmet Helvaci |
-| Total|| 970 min. |
+| `8` | Advanced search implementation | 150 min. | Date formating of retrived articles fixed on services.py.  | Selin Kocakuşak |
+| Total|| 1120 min. |
 
 ### Week 9
 
@@ -134,7 +139,8 @@ Welcome to the Swe574-Group4 wiki!
 | `9` | Annotation feature | 180 min. | Creating methods for saving annotations in database in JsonLD format | Umut Yılmaz |
 | `9` | Annotation feature | 120 min. | Creating another table in the database different from medicles for annotation | Umut Yılmaz |
 | `9` | User search with tags | 150 min. | Feature added to search with user tags | Ahmet Helvaci |
-| Total|| 1135 min. |
+| `9` | Advanced search annotation | 110 min. | Annotation search is merged on term search. | Selin Kocakuşak |
+| Total|| 1245 min. |
 
 ### Week 10
 
@@ -145,7 +151,8 @@ Welcome to the Swe574-Group4 wiki!
 | `10` | Database issue| 40 min. |  Resolved database migration and retrieval issue| Alper Pazarlioglu |
 | `10` | Following articles feature | 50 min. | Implemented favorites list | Alper Pazarlioglu |
 | `10` | Follower count implementation | 120 min. | User following and follower count implementation| Ahmet Helvaci |
-| Total|| 400 min. |
+| `10` | Ajax attempt for advanced search | 100 min. | Advanced search result page Ajax implementation| Selin Kocakuşak |
+| Total|| 500 min. |
 
 ### Week 11
 
@@ -161,7 +168,8 @@ Welcome to the Swe574-Group4 wiki!
 | `11` | User activity improvements | 75 min. | Worked on the bugs  | Ramazan Kilimci |
 | `11` | Activity page migration + date comparison of activities | 75 min. |  | Ramazan Kilimci |
 | `11` | JSON deserialization of user activities | 45 min. |  | Ramazan Kilimci |
-| Total | | 655 min. |
+| `11` | Tests for advanced search completed. | 80 min. | Test written and applied for advanced search. | Selin Kocakuşak |
+| Total | | 735 min. |
 
 ### Week 12
 
@@ -171,4 +179,6 @@ Welcome to the Swe574-Group4 wiki!
 | `12` | Test Case preparation | 110 min. | Prepared and tested cases  | Ramazan Kilimci |
 | `12` | Prepare design docs | 40 min. |  | Ramazan Kilimci |
 | `12` | Solved merge issues | 35 min. |  | Ramazan Kilimci |
-| Total | | 300 min. |
+| `12` | Implementation of multi-word advanced search. | 120 min. |  | Selin Kocakuşak |
+| `12` | Prepared test case for advanced search. | 60 min. |  | Selin Kocakuşak |
+| Total | | 480 min. |
