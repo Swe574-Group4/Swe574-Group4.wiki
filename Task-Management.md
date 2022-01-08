@@ -189,6 +189,8 @@ Welcome to the Swe574-Group4 wiki!
 | `12` | Documentation. | 180min. | Final report documentation(user test, user manual,non-member test). | Ahmet Helvaci |
 | `12` | Documentation. | 120 min. | Prepared final report (Test cases, User manual, requirements related to annotation) | Umut Yılmaz |
 | `12` | Documentation. | 180 min. | Fixed bug related to annotation feature | Umut Yılmaz |
-
-
-| Total | | 1140 min. |
+| `12` | Wiki page update | 30 min. | Added missing design docs | Ramazan Kilimci |
+| `12` | CustomUser model bug | 30 min. | Solved last login time problem | Ramazan Kilimci |
+| `12` | Follow click bug | 70 min. | Solved follow click bug | Ramazan Kilimci |
+| `12` | Documentation | 180 min. | Solved follow click bug | Ramazan Kilimci |
+| Total | | 1450 min. |
