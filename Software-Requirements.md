@@ -22,9 +22,11 @@
 | |  `12.5.` User shall be able to see the number of users that profile follow.|User Profile|
 | |  `12.6.` User shall be able to see top used tags of a user .|User Profile|
 | |  `12.7.` User shall be able to see articles that profile tagged recently .|User Profile|
-
-
-
+| `13` |User shall able to annotate by selecting one or more keywords by moving the cursor on the article abstract.  | Annotation|
+| |  `13.1.` Users shall be able to see the headline of the selected keyword/s filled for them.|Annotation|
+| |  `13.2.` Users shall not be able to change the headline of the selected keyword/s filled for them.|Annotation|
+| |  `13.3.` Users shall be able to fill the free text field under the headline of the selected keyword/s.|Annotation|
+| |  `13.4.` Users shall be able to submit annotation by clicking on "Add Annotation".|Annotation|
 
 | No | <div align="left" > System Requirements |  |
 | --- | --- |--- |
@@ -44,9 +46,11 @@
 | |  `7.1.` System shall enable users to redirect Wikidata link by tag.|Tagging|
 | `8` |System shall allow users to create semantic tags.|Tagging|
 | |  `8.1.` System shall allow semantic tags associated with the URL from [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page).|Tagging|
-| `9` |System shall allow tags only with the proof of concept such as title, and keywords retrieved from PubMed.|Tagging|
-
-
+| `9` |System shall allow tags only with the proof of concept such as title, and keywords retrieved from Wikidata.|Tagging|
+| `10` |System shall be able to get a selected text on an article abstract.|Annotation|
+| |  `10.1.` System shall be able to fill the headline of the selected keyword/s automatically.|Annotation|
+| |  `10.2.` System shall be able to save the headline of the selected keyword/s.|Annotation|
+| |  `10.3.` System shall be able to save the free text field filled by users.|Annotation|
 
 ### Non-functional Requirements
 |  | <div align="left" > Availability and Reliability Requirements | 
