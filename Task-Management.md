@@ -169,7 +169,9 @@ Welcome to the Swe574-Group4 wiki!
 | `11` | Activity page migration + date comparison of activities | 75 min. |  | Ramazan Kilimci |
 | `11` | JSON deserialization of user activities | 45 min. |  | Ramazan Kilimci |
 | `11` | Tests for advanced search completed. | 80 min. | Test written and applied for advanced search. | Selin Kocakuşak |
-| Total | | 735 min. |
+| `11` | Bug fix. | 180min. | Bugs fixed in the profile page and user search result. | Ahmet Helvaci |
+| `11` | Documentation preparation. | 90min. | Started documentation of the final report. | Ahmet Helvaci |
+| Total | | 1000 min. |
 
 ### Week 12
 
@@ -181,4 +183,6 @@ Welcome to the Swe574-Group4 wiki!
 | `12` | Solved merge issues | 35 min. |  | Ramazan Kilimci |
 | `12` | Implementation of multi-word advanced search. | 120 min. |  | Selin Kocakuşak |
 | `12` | Prepared test case for advanced search. | 60 min. |  | Selin Kocakuşak |
-| Total | | 480 min. |
+| `12` | Non-member user test. | 180min. | Non-member test has been done with Omer Yedikaya. | Ahmet Helvaci |
+| `12` | Documentation. | 180min. | Final report documentation(user test, user manual,non-member test). | Ahmet Helvaci |
+| Total | | 840 min. |
