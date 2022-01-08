@@ -7,6 +7,7 @@
 | `3` |User shall be able to search by filtering title, authors, date and keywords if the login is successful.|Advanced Search|
 | |  `3.1.` User shall be able to filter date with the beginning and the end date.|Advanced Search|
 | |  `3.2.` User shall be able to view article results both in descending and ascending order.|Advanced Search|
+| |  `3.3.` User shall be able to reverse article results date sorting by clicking reverse.|Advanced Search|
 | `4` |User shall be able to search multi-word keywords in the term field if the login is successful.| Advanced Search|
 | `5` |User shall be able to make annotation search by filling term field, by making "search in annotations" activated in the advanced search.|Advanced Search|
 | `6` |User shall be able to tag documents from [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) if the login is successful.|Tagging|
