@@ -151,7 +151,7 @@ Welcome to the Swe574-Group4 wiki!
 | `10` | Database issue| 40 min. |  Resolved database migration and retrieval issue| Alper Pazarlioglu |
 | `10` | Following articles feature | 50 min. | Implemented favorites list | Alper Pazarlioglu |
 | `10` | Database issue| 45 min. |  Resolved database migration issues by repopulating database| Umut Yılmaz |
-| `10` | Following articles feature | 70 min. | Implemented annotation feature (frontend) | Umut Yılmaz |
+| `10` | Annotation feature | 70 min. | Implemented annotation feature (frontend) | Umut Yılmaz |
 | `10` | Follower count implementation | 120 min. | User following and follower count implementation| Ahmet Helvaci |
 | `10` | Ajax attempt for advanced search | 100 min. | Advanced search result page Ajax implementation| Selin Kocakuşak |
 | Total|| 615 min. |
