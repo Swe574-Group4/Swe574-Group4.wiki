@@ -150,9 +150,11 @@ Welcome to the Swe574-Group4 wiki!
 | `10` | Following articles feature revision| 130 min. |  Updated favorite view to the changes related to activity stream format. (JsonLD format and simplified db model) | Alper Pazarlioglu |
 | `10` | Database issue| 40 min. |  Resolved database migration and retrieval issue| Alper Pazarlioglu |
 | `10` | Following articles feature | 50 min. | Implemented favorites list | Alper Pazarlioglu |
+| `10` | Database issue| 45 min. |  Resolved database migration issues by repopulating database| Umut Yılmaz |
+| `10` | Following articles feature | 70 min. | Implemented annotation feature froetend | Umut Yılmaz |
 | `10` | Follower count implementation | 120 min. | User following and follower count implementation| Ahmet Helvaci |
 | `10` | Ajax attempt for advanced search | 100 min. | Advanced search result page Ajax implementation| Selin Kocakuşak |
-| Total|| 500 min. |
+| Total|| 615 min. |
 
 ### Week 11
 
@@ -185,4 +187,8 @@ Welcome to the Swe574-Group4 wiki!
 | `12` | Prepared test case for advanced search. | 60 min. |  | Selin Kocakuşak |
 | `12` | Non-member user test. | 180min. | Non-member test has been done with Omer Yedikaya. | Ahmet Helvaci |
 | `12` | Documentation. | 180min. | Final report documentation(user test, user manual,non-member test). | Ahmet Helvaci |
-| Total | | 840 min. |
+| `12` | Documentation. | 120 min. | Prepared final report (Test cases, User manual, requirements related to annotation) | Umut Yılmaz |
+| `12` | Documentation. | 180 min. | Fixed bug related to annotation feature | Umut Yılmaz |
+
+
+| Total | | 1140 min. |
