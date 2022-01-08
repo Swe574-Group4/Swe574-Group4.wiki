@@ -58,9 +58,12 @@
 | `8` |System shall allow users to create semantic tags.|Tagging|
 | |  `8.1.` System shall allow semantic tags associated with the URL from [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page).|Tagging|
 | `9` |System shall be able to get a selected text on an article abstract.|Annotation|
-| |  `9.1.` System shall be able to fill the headline of the selected keyword/s automatically.|Annotation|
-| |  `9.2.` System shall be able to save the headline of the selected keyword/s.|Annotation|
-| |  `9.3.` System shall be able to save the free text field filled by users.|Annotation|
+| |  `9.1.` System shall be able to save the headline of the selected keyword/s.|Annotation|
+| |  `9.2.` System shall be able to save the free text field filled by users.|Annotation|
+| |  `9.3.` System shall be able to display the previous annotations.|Annotation|
+
+
+
 
 ### Non-functional Requirements
 |  | <div align="left" > Availability and Reliability Requirements | 
