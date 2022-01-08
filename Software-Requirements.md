@@ -15,19 +15,22 @@
 | `8` |User shall have a view activities of who they follow if the login is successful.|Activity|
 | `10` |User shall follow users if the user logged in. | Activity |
 | `11` |User shall unfollow users if the user logged in. | Activity |
-| `12` |User shall able to see the user profile page containing their biography. | User Profile|
-| |  `12.1.` Users shall be able to see tagged articles by the user in their user profile page .|User Profile|
-| |  `12.2.` User shall be able to follow the user from the user profile page.|User Profile|
-| |  `12.3.` User shall be able go to the article page from the user profile  .|User Profile|
-| |  `12.4.` User shall be able to see the number of followers that profile has  .|User Profile|
-| |  `12.5.` User shall be able to see the number of users that profile follow.|User Profile|
-| |  `12.6.` User shall be able to see top used tags of a user .|User Profile|
-| |  `12.7.` User shall be able to see articles that profile tagged recently .|User Profile|
-| `13` |User shall able to annotate by selecting one or more keywords by moving the cursor on the article abstract.  | Annotation|
-| |  `13.1.` Users shall be able to see the headline of the selected keyword/s filled for them.|Annotation|
-| |  `13.2.` Users shall not be able to change the headline of the selected keyword/s filled for them.|Annotation|
-| |  `13.3.` Users shall be able to fill the free text field under the headline of the selected keyword/s.|Annotation|
-| |  `13.4.` Users shall be able to submit annotation by clicking on "Add Annotation".|Annotation|
+| `12` |User shall favorite articles if the user logged in. | Activity |
+| `13` |User shall unfavorite articles if the user logged in. | Activity |
+| `14` |User shall see search activity if the user logged in. | Activity |
+| `15` |User shall able to see the user profile page containing their biography. | User Profile|
+| |  `15.1.` Users shall be able to see tagged articles by the user in their user profile page .|User Profile|
+| |  `15.2.` User shall be able to follow the user from the user profile page.|User Profile|
+| |  `15.3.` User shall be able go to the article page from the user profile  .|User Profile|
+| |  `15.4.` User shall be able to see the number of followers that profile has  .|User Profile|
+| |  `15.5.` User shall be able to see the number of users that profile follow.|User Profile|
+| |  `15.6.` User shall be able to see top used tags of a user .|User Profile|
+| |  `15.7.` User shall be able to see articles that profile tagged recently .|User Profile|
+| `16` |User shall able to annotate by selecting one or more keywords by moving the cursor on the article abstract.  | Annotation|
+| |  `16.1.` Users shall be able to see the headline of the selected keyword/s filled for them.|Annotation|
+| |  `16.2.` Users shall not be able to change the headline of the selected keyword/s filled for them.|Annotation|
+| |  `16.3.` Users shall be able to fill the free text field under the headline of the selected keyword/s.|Annotation|
+| |  `16.4.` Users shall be able to submit annotation by clicking on "Add Annotation".|Annotation|
 
 | No | <div align="left" > System Requirements |  |
 | --- | --- |--- |
