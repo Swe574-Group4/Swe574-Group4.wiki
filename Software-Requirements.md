@@ -27,11 +27,17 @@
 | |  `16.5.` User shall be able to see the number of users that profile follow.|User Profile|
 | |  `16.6.` User shall be able to see top used tags of a user .|User Profile|
 | |  `16.7.` User shall be able to see articles that profile tagged recently .|User Profile|
-| `17` |User shall able to annotate by selecting one or more keywords by moving the cursor on the article abstract.  | Annotation|
-| |  `17.1.` Users shall be able to see the headline of the selected keyword/s filled for them.|Annotation|
-| |  `17.2.` Users shall not be able to change the headline of the selected keyword/s filled for them.|Annotation|
-| |  `17.3.` Users shall be able to fill the free text field under the headline of the selected keyword/s.|Annotation|
-| |  `17.4.` Users shall be able to submit annotation by clicking on "Add Annotation".|Annotation|
+| `17` |Users shall be able to annotate by selecting one or more keywords by moving the cursor on the article abstract.	| Annotation|
+| |  `17.1.` Users shall be able to see the text of the highlighted part in the annotation section. |Annotation|
+| |  `17.2.` Users shall be able to fill the free text field under the headline of the selected text section.|Annotation|
+| |  `17.3.` Users shall be able to submit annotations by clicking on "Add Annotation".|Annotation|
+| |  `17.4.` Users shall be able to see all annotated text sections on the article abstract as highlighted.|Annotation|
+| |  `17.5.` Users shall be able to click individual annotations below the article abstract.|Annotation|
+| |  `17.6.` Users shall be able to see the details of each individual annotation after they click it.|Annotation|
+| |  `17.7.` Details of each annotation shall contain annotation input, annotation date, and creator of that annotation.|Annotation|
+
+
+
 
 | No | <div align="left" > System Requirements |  |
 | --- | --- |--- |
