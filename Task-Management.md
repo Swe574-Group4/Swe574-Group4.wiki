@@ -193,4 +193,7 @@ Welcome to the Swe574-Group4 wiki!
 | `12` | CustomUser model bug | 30 min. | Solved last login time problem | Ramazan Kilimci |
 | `12` | Follow click bug | 70 min. | Solved follow click bug | Ramazan Kilimci |
 | `12` | Documentation | 180 min. | Solved follow click bug | Ramazan Kilimci |
-| Total | | 1450 min. |
+| `12` | Test Case preparation | 50 min. | Prepared user test cases  | Alper Pazarlioglu |
+| `12` | Bug detection prior to demo | 100 min. | Manually tested features for real-life usage  | Alper Pazarlioglu |
+| `12` | Demo preparation | 120 min. | Prepared demo scenario  | Alper Pazarlioglu |
+| Total | | 1720 min. |
