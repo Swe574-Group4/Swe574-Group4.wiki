@@ -28,7 +28,6 @@ Please go to [**views.py**](https://github.com/Swe574-Group4/Swe574-Group4/blob/
                             "id": request.user.id,
                             "type": "Person",
                             "name": str(request.user),
-                            "nickname": "pseudo",
                             "email_sha1": request.user.email
                         },
                         "created": str(datetime.datetime.now().date())
